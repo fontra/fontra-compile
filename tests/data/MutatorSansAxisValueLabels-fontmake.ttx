@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.68">
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.69">
 
   <GlyphOrder>
     <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
@@ -12,12 +12,12 @@
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
     <fontRevision value="1.002"/>
-    <checkSumAdjustment value="0x51bf2605"/>
+    <checkSumAdjustment value="0x50e79891"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
-    <created value="Tue Nov  3 14:48:24 2026"/>
-    <modified value="Tue Nov  3 14:48:24 2026"/>
+    <created value="Mon Dec 14 11:48:37 2026"/>
+    <modified value="Mon Dec 14 11:48:37 2026"/>
     <xMin value="20"/>
     <yMin value="-200"/>
     <xMax value="450"/>
@@ -351,25 +351,25 @@
     <!-- AxisValueCount=4 -->
     <AxisValueArray>
       <AxisValue index="0" Format="1">
-        <AxisIndex value="0"/>
+        <AxisIndex value="0"/>  <!-- weight -->
         <Flags value="0"/>
         <ValueNameID value="258"/>  <!-- Light -->
         <Value value="100.0"/>
       </AxisValue>
       <AxisValue index="1" Format="1">
-        <AxisIndex value="0"/>
+        <AxisIndex value="0"/>  <!-- weight -->
         <Flags value="2"/>  <!-- ElidableAxisValueName -->
         <ValueNameID value="2"/>  <!-- Regular -->
         <Value value="400.0"/>
       </AxisValue>
       <AxisValue index="2" Format="1">
-        <AxisIndex value="0"/>
+        <AxisIndex value="0"/>  <!-- weight -->
         <Flags value="0"/>
         <ValueNameID value="260"/>  <!-- Medium -->
         <Value value="600.0"/>
       </AxisValue>
       <AxisValue index="3" Format="1">
-        <AxisIndex value="0"/>
+        <AxisIndex value="0"/>  <!-- weight -->
         <Flags value="0"/>
         <ValueNameID value="261"/>  <!-- Black -->
         <Value value="900.0"/>
