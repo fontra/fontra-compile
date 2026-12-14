@@ -1,6 +1,6 @@
-fonttools==4.68.0
+fonttools==4.69.1
 fontmake==3.12.2
-fontc==1.0.0
+fontc==2.0.1
 booleanOperations==0.10.0
 ufo2ft==3.11.0
 git+https://github.com/fontra/fontra.git
